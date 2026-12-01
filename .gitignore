@@ -1,0 +1,6 @@
+.venv/ 
+uploads/ 
+banners/ 
+*.mp4 
+__pycache__/ 
+.env

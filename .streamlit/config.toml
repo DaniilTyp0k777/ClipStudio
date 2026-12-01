@@ -1,0 +1,19 @@
+[server]
+maxUploadSize = 8192
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#F5A524"
+backgroundColor = "#0E0F11"
+secondaryBackgroundColor = "#17191D"
+textColor = "#E6E7E9"
+borderColor = "#262A30"
+baseRadius = "6px"
+font = "sans-serif"
